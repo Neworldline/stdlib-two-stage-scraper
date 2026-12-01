@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cookie.txt
+lanqiao_python_b_c.csv
+lanqiao_python_b_c.json
+lanqiao_python_bc_raw.json
+lanqiao_python_b_c_problems/
+.DS_Store
